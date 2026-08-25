@@ -1,4 +1,4 @@
-### Hello, I'm Lee Sihyeon!
+### Hello, I'm Lee Sihyeon! 👋
 
 - Medical Software Developer
 - Konyang University, Medical IT Engineering (건양대학교 의료IT공학과)
