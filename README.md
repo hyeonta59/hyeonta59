@@ -5,6 +5,7 @@
 - Seoul, South Korea
 - Blog: https://blog.naver.com/hyeonta59
 
-### Tech Stack
-- Languages: Java, JavaScript, Python
-- Frontend & Tools: React, HTML/CSS, Git, GitHub
+### Tech Stack & Tools
+- **Languages**: Java, JavaScript, Python
+- **Frontend & UI/UX**: React, HTML/CSS, Figma
+- **Tools & Version Control**: Git, GitHub
