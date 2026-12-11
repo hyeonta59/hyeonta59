@@ -1,11 +1,16 @@
-### Hello, I'm Lee Sihyeon! 👋
+### Hi, I'm Si Hyeon Lee! 👋
 
-- Medical Software Developer
-- Konyang University, Medical IT Engineering (건양대학교 의료IT공학과)
-- Seoul, South Korea
-- Blog: https://blog.naver.com/hyeonta59
+**Software Developer | Medical IT & AI**
 
-### Tech Stack & Tools
-- **Languages**: Java, JavaScript, Python
-- **Frontend & UI/UX**: React, HTML/CSS, Figma
-- **Tools & Version Control**: Git, GitHub
+- 🎓 Medical IT Engineering, Konyang University
+- 💻 Interested in Software Development and AI
+- 🏥 Project Experience in Healthcare and AI Applications
+
+### Tech Stack
+
+- **Languages**: Java, Python, JavaScript
+- **Web**: Spring Boot, React, FastAPI
+- **AI / Data**: PyTorch, LangChain
+- **Mobile & Prototyping**: Android Studio, App Inventor
+- **Database**: MySQL, MariaDB
+- **Tools**: Git, GitHub, VS Code, IntelliJ IDEA
