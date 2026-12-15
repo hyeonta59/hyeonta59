@@ -65,7 +65,7 @@
 | **HelpUp** | 2024.08–2024.12 | 사용자 맞춤형 긴급 구조 요청 애플리케이션 | CM, UI 설계 및 화면 구현, 형상 관리 | Git, GitHub, Microsoft Teams, Figma |
 | **Real-Time IV Monitoring System** | 2024.03–2024.06 | 수액 무게 측정 데이터를 활용한 실시간 수액 잔량 및 교체 시점 모니터링 시스템 | PM, 요구사항 분석, 센서 및 애플리케이션 연동 | Arduino, HX711, HC-06 Bluetooth, MIT App Inventor, Firebase |
 
----
+<img src="https://dummyimage.com/1200x1/7A828E/7A828E.png" width="100%" height="1" alt="divider"/>
 
 ## 🎓 Education
 
@@ -75,7 +75,7 @@
 **Hankyung.com IT Education Center**  
 AI 및 Java Spring 기반 풀스택 개발 과정 | 2026.06–2026.12 (952시간)
 
----
+<img src="https://dummyimage.com/1200x1/7A828E/7A828E.png" width="100%" height="1" alt="divider"/>
 
 ## 🏆 Awards & Activities
 
@@ -84,7 +84,7 @@ AI 및 Java Spring 기반 풀스택 개발 과정 | 2026.06–2026.12 (952시간
 - 2026 한국지식정보기술학회 학술대회 구두 발표
   - 뇌 CT 영상 기반 뇌졸중 진단 보조 시스템 관련 논문 발표
 
----
+<img src="https://dummyimage.com/1200x1/7A828E/7A828E.png" width="100%" height="1" alt="divider"/>
 
 ## 📫 Contact
 
