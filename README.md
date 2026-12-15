@@ -11,9 +11,11 @@
 
 <h2><strong>About Me</strong></h2>
 
+<h4>
 의료IT공학을 전공하며 웹 서비스 개발과 AI 기반 응용 프로그램 개발을 경험했습니다.<br/>
 학부 프로젝트와 개발 교육을 통해 백엔드 기능 구현부터 UI 설계 및 화면 구현까지 다양한 개발 과정을 경험했습니다.<br/>
 기술과 데이터를 연결해 안정적으로 동작하는 서비스를 만드는 개발자를 지향합니다.
+</h4>
 
 <br/>
 <img src="https://dummyimage.com/1200x1/333333/333333.png" width="100%" height="1" alt="divider"/>
@@ -21,26 +23,26 @@
 
 <h2><strong>Tech Stack</strong></h2>
 
-**Backend**<br/>
+<h4>Backend</h4>
 <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
 <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
 <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white"/>
 <img src="https://img.shields.io/badge/MyBatis-000000?style=flat-square"/>
 <img src="https://dummyimage.com/1200x1/E5E7EB/E5E7EB.png" width="100%" height="1" alt="sub-divider"/>
 
-**Frontend**<br/>
+<h4>Frontend</h4>
 <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
 <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
 <img src="https://dummyimage.com/1200x1/E5E7EB/E5E7EB.png" width="100%" height="1" alt="sub-divider"/>
 
-**Database**<br/>
+<h4>Database</h4>
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
 <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black"/>
 <img src="https://dummyimage.com/1200x1/E5E7EB/E5E7EB.png" width="100%" height="1" alt="sub-divider"/>
 
-**AI & Healthcare Software**<br/>
+<h4>AI & Healthcare Software</h4>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
 <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
 <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
@@ -48,12 +50,12 @@
 <img src="https://img.shields.io/badge/PyQt5-41CD52?style=flat-square&logo=qt&logoColor=white"/>
 <img src="https://dummyimage.com/1200x1/E5E7EB/E5E7EB.png" width="100%" height="1" alt="sub-divider"/>
 
-**Mobile & Device Integration**<br/>
+<h4>Mobile & Device Integration</h4>
 <img src="https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white"/>
 <img src="https://img.shields.io/badge/App_Inventor-8B5CF6?style=flat-square"/>
 <img src="https://dummyimage.com/1200x1/E5E7EB/E5E7EB.png" width="100%" height="1" alt="sub-divider"/>
 
-**Tools**<br/>
+<h4>Tools</h4>
 <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
 <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
 <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white"/>
@@ -65,8 +67,10 @@
 
 <h2><strong>Education</strong></h2>
 
+<h4>
 건양대학교 — 의료IT공학과 (2023.03 – 2027.02 졸업 예정)<br/>
 한경닷컴 IT교육센터 — AI·자바 스프링 기반 풀스택 개발 과정 (2026.06 – 2026.12 | 952시간)
+</h4>
 
 <br/>
 <img src="https://dummyimage.com/1200x1/333333/333333.png" width="100%" height="1" alt="divider"/>
