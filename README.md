@@ -1,5 +1,4 @@
 
-```markdown
 <div align="center">
   <img
     src="https://capsule-render.vercel.app/api?type=rect&color=6A78A9&height=180&section=header&text=SI%20HYEON%20LEE&fontSize=42&fontColor=FFFFFF&fontAlignY=40&desc=Software%20Developer%20%7C%20Medical%20IT%20%26%20AI&descSize=16&descAlignY=65"
@@ -151,4 +150,3 @@ AI & Java Spring Full-Stack Development Course
     <img src="https://img.shields.io/badge/Blog-03C75A?style=flat-square&logo=naver&logoColor=white"/>
   </a>
 </div>
-```
