@@ -6,7 +6,7 @@
 />
 
 <br/>
-<img src="https://dummyimage.com/1200x2/111111/111111.png" width="100%" height="2" alt="divider"/>
+<img src="https://dummyimage.com/1200x3/000000/000000.png" width="100%" height="3" alt="divider"/>
 <br/>
 
 <h2><strong>About Me</strong></h2>
@@ -16,7 +16,7 @@
 기술과 데이터를 연결해 안정적으로 동작하는 서비스를 만드는 개발자를 지향합니다.
 
 <br/>
-<img src="https://dummyimage.com/1200x2/111111/111111.png" width="100%" height="2" alt="divider"/>
+<img src="https://dummyimage.com/1200x3/000000/000000.png" width="100%" height="3" alt="divider"/>
 <br/>
 
 <h2><strong>Tech Stack</strong></h2>
@@ -60,7 +60,7 @@
 <img src="https://img.shields.io/badge/MySQL_Workbench-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
 
 <br/>
-<img src="https://dummyimage.com/1200x2/111111/111111.png" width="100%" height="2" alt="divider"/>
+<img src="https://dummyimage.com/1200x3/000000/000000.png" width="100%" height="3" alt="divider"/>
 <br/>
 
 <h2><strong>Education</strong></h2>
@@ -76,7 +76,7 @@ AI·자바 스프링 기반 풀스택 개발 과정<br/>
 2026.06 – 2026.12 | 952시간
 
 <br/>
-<img src="https://dummyimage.com/1200x2/111111/111111.png" width="100%" height="2" alt="divider"/>
+<img src="https://dummyimage.com/1200x3/000000/000000.png" width="100%" height="3" alt="divider"/>
 <br/>
 
 <h2><strong>Awards & Activities</strong></h2>
@@ -87,7 +87,7 @@ AI·자바 스프링 기반 풀스택 개발 과정<br/>
   - 뇌 CT 기반 뇌졸중 진단 보조 시스템 및 사용자 인터페이스 설계
 
 <br/>
-<img src="https://dummyimage.com/1200x2/111111/111111.png" width="100%" height="2" alt="divider"/>
+<img src="https://dummyimage.com/1200x3/000000/000000.png" width="100%" height="3" alt="divider"/>
 <br/>
 
 <h2><strong>Projects</strong></h2>
@@ -149,7 +149,7 @@ AI·자바 스프링 기반 풀스택 개발 과정<br/>
 </table>
 
 <br/>
-<img src="https://dummyimage.com/1200x2/111111/111111.png" width="100%" height="2" alt="divider"/>
+<img src="https://dummyimage.com/1200x3/000000/000000.png" width="100%" height="3" alt="divider"/>
 <br/>
 
 <h2><strong>Contact</strong></h2>
