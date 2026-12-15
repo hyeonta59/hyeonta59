@@ -8,7 +8,7 @@
 프로젝트에서 데이터 수집과 기능 구현뿐 아니라 UI 설계 및 화면 구현에도 꾸준히 참여했습니다.<br/>
 서비스의 전체 흐름을 이해하고 요구사항에 맞는 기능을 안정적으로 구현하는 개발자를 지향합니다.
 
----
+<img src="https://dummyimage.com/1200x1/1F2428/1F2428.png" width="100%" height="1" alt="divider"/>
 
 ## 🛠️ Tech Stack
 
@@ -52,7 +52,7 @@
 ![MySQL Workbench](https://img.shields.io/badge/MySQL_Workbench-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Microsoft Teams](https://img.shields.io/badge/Microsoft_Teams-6264A7?style=flat-square&logo=microsoftteams&logoColor=white)
 
----
+<img src="https://dummyimage.com/1200x1/1F2428/1F2428.png" width="100%" height="1" alt="divider"/>
 
 ## 📂 Projects
 
