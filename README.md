@@ -61,7 +61,7 @@
 |---|---|---|---|---|
 | **스마트 재고·물류 관리 시스템 (STOCK-ON)** | 2026.11–2026.12 | 전자결재 기반 스마트 재고·물류 관리 시스템 | 입고 및 재고 기능 개발 | Java, Spring Boot, Spring Security, JWT, MyBatis, MySQL, React, TypeScript |
 | **주식 투자 지원 플랫폼 (MOOD-ON)** | 2026.10–2026.11 | 주식 뉴스 감성 분석과 시장 데이터를 활용한 초보 투자자 지원 플랫폼 | 주식 데이터 수집 로직 및 대시보드 연동 | Java, Spring Boot, FastAPI, LangChain, Gemini API, React, MySQL |
-| **조영증강 뇌종양 MRI 변환 시스템 (V-MAP)** | 2026.03–2026.06 | 비조영 MRI를 기반으로 조영증강 MRI 영상으로 변환하는 시스템 | PM, MRI 결과 시각화 및 비교 기능 구현, UI 설계·개발 | Python, PyTorch |
+| **조영증강 뇌종양 MRI 변환 시스템 (V-MAP)** | 2026.03–2026.06 | 비조영 MRI 기반 뇌종양 조영증강 영상 변환 시스템 | PM, MRI 결과 시각화 및 비교 기능 구현, UI 설계·개발 | Python, PyTorch |
 | **뇌졸중 진단 보조 AI 시스템** | 2025.03–2025.06 | 뇌 CT 영상 기반 뇌졸중 유형 분류 및 오버레이 병변 위치 추출·시각화 | 영상 전처리, 오버레이 기반 병변 위치 추출 모델 학습·구현, UI 연동 | Python, PyTorch, PyQt5 |
 | **긴급 구조 요청 앱 (HelpUp)** | 2024.08–2024.12 | 사용자 맞춤형 긴급 구조 요청 앱 | CM, UI 설계 및 화면 구현, 비상연락처 연락 기능 구현, 형상 관리 | Java, Android Studio, Git, GitHub, Microsoft Teams, Figma |
 | **실시간 수액 모니터링 시스템** | 2024.03–2024.06 | 수액 무게 측정 기반 실시간 수액 잔량 및 교체 시점 모니터링 | PM, 요구사항 분석, 센서·블루투스 통신 및 앱 연동, 잔량·교체 시점 로직 구현 | Arduino C++, HX711, HC-06 Bluetooth, MIT App Inventor, Firebase |
