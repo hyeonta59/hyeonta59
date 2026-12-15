@@ -1,6 +1,6 @@
 ![Header](https://capsule-render.vercel.app/api?type=rect&color=6A78A9&height=175&section=header&text=SI%20HYEON%20LEE&fontSize=40&fontColor=FFFFFF&fontAlignY=42&desc=Software%20Developer%20%7C%20Medical%20IT%20and%20AI&descSize=16&descAlignY=68)
 
-<img src="https://dummyimage.com/1200x1/4B5563/4B5563.png" width="100%" height="1" alt="divider"/>
+<img src="https://dummyimage.com/1200x1/1F2428/1F2428.png" width="100%" height="1" alt="divider"/>
 
 ## 👋 About Me
 
