@@ -1,6 +1,6 @@
-![Header](https://capsule-render.vercel.app/api?type=rect&color=6A78A9&height=175&section=header&text=SI%20HYEON%20LEE&fontSize=40&fontColor=FFFFFF&fontAlignY=42&desc=Software%20Developer%20%7C%20Medical%20IT%20and%20AI&descSize=16&descAlignY=68)
+<img src="https://capsule-render.vercel.app/api?type=rect&color=6A78A9&height=175&section=header&text=SI%20HYEON%20LEE&fontSize=40&fontColor=FFFFFF&fontAlignY=42&desc=Software%20Developer%20%7C%20Medical%20IT%20and%20AI&descSize=16&descAlignY=68" width="100%" alt="Header"/>
 
-<img src="https://dummyimage.com/1200x1/1F2428/1F2428.png" width="100%" height="1" alt="divider"/>
+<img src="https://dummyimage.com/1200x1/7A828E/7A828E.png" width="100%" height="1" alt="divider"/>
 
 ## 👋 About Me
 
@@ -8,7 +8,7 @@
 프로젝트에서 데이터 수집과 기능 구현뿐 아니라 UI 설계 및 화면 구현에도 꾸준히 참여했습니다.<br/>
 서비스의 전체 흐름을 이해하고 요구사항에 맞는 기능을 안정적으로 구현하는 개발자를 지향합니다.
 
-<img src="https://dummyimage.com/1200x1/1F2428/1F2428.png" width="100%" height="1" alt="divider"/>
+<img src="https://dummyimage.com/1200x1/7A828E/7A828E.png" width="100%" height="1" alt="divider"/>
 
 ## 🛠️ Tech Stack
 
