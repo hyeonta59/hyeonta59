@@ -5,7 +5,7 @@
   width="100%"
 />
 
----
+<br/>
 
 <h2><strong>About Me</strong></h2>
 
@@ -13,7 +13,7 @@
 학부 프로젝트와 개발 교육을 통해 백엔드 기능 구현부터 UI 설계 및 화면 구현까지 다양한 개발 과정을 경험했습니다.<br/>
 기술과 데이터를 연결해 안정적으로 동작하는 서비스를 만드는 개발자를 지향합니다.
 
----
+<br/>
 
 <h2><strong>Tech Stack</strong></h2>
 
@@ -60,7 +60,7 @@
 <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white"/>
 <img src="https://img.shields.io/badge/MySQL_Workbench-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
 
----
+<br/>
 
 <h2><strong>Education</strong></h2>
 
@@ -74,7 +74,7 @@
 AI·자바 스프링 기반 풀스택 개발 과정<br/>
 2026.06 – 2026.12 | 952시간
 
----
+<br/>
 
 <h2><strong>Awards & Activities</strong></h2>
 
@@ -83,7 +83,7 @@ AI·자바 스프링 기반 풀스택 개발 과정<br/>
 - **논문 구두 발표** – 한국지식정보기술학회 학술대회 (2026)
   - 뇌 CT 기반 뇌졸중 진단 보조 시스템 및 사용자 인터페이스 설계
 
----
+<br/>
 
 <h2><strong>Projects</strong></h2>
 
@@ -143,7 +143,7 @@ AI·자바 스프링 기반 풀스택 개발 과정<br/>
   </tbody>
 </table>
 
----
+<br/>
 
 <h2><strong>Contact</strong></h2>
 
