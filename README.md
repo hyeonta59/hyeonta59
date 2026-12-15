@@ -23,7 +23,7 @@
 <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white"/>
 <img src="https://img.shields.io/badge/MyBatis-000000?style=flat-square"/>
 
-<hr size="1" color="#E5E7EB"/>
+<br/><br/>
 
 **Frontend**<br/>
 <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
@@ -31,13 +31,13 @@
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
 <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
 
-<hr size="1" color="#E5E7EB"/>
+<br/><br/>
 
 **Database**<br/>
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
 <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black"/>
 
-<hr size="1" color="#E5E7EB"/>
+<br/><br/>
 
 **AI & Healthcare Software**<br/>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
@@ -46,13 +46,13 @@
 <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/>
 <img src="https://img.shields.io/badge/PyQt5-41CD52?style=flat-square&logo=qt&logoColor=white"/>
 
-<hr size="1" color="#E5E7EB"/>
+<br/><br/>
 
 **Mobile & Device Integration**<br/>
 <img src="https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white"/>
 <img src="https://img.shields.io/badge/App_Inventor-8B5CF6?style=flat-square"/>
 
-<hr size="1" color="#E5E7EB"/>
+<br/><br/>
 
 **Tools**<br/>
 <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
@@ -68,7 +68,7 @@
 의료IT공학과<br/>
 2023.03 – 2027.02 (졸업 예정)
 
-<hr size="1" color="#E5E7EB"/>
+<br/>
 
 **한경닷컴 IT교육센터**<br/>
 AI·자바 스프링 기반 풀스택 개발 과정<br/>
