@@ -2,6 +2,7 @@
 ![Header](https://capsule-render.vercel.app/api?type=rect&color=2C3E50&height=175&section=header&text=SI%20HYEON%20LEE&fontSize=40&fontColor=FFFFFF&fontAlignY=42&desc=Software%20Developer%20%7C%20Medical%20IT%20and%20AI&descSize=16&descAlignY=68)
 
 ## 👋 About Me
+
 ---
 
 의료IT공학을 전공하며 웹 애플리케이션, AI 기반 분석 시스템 및 디바이스 연동 소프트웨어를 개발했습니다.
@@ -11,6 +12,7 @@
 서비스의 전체 흐름을 이해하고 요구사항에 맞는 기능을 안정적으로 구현하는 개발자를 지향합니다.
 
 ## 🛠️ Tech Stack
+
 ---
 
 **Backend**
@@ -54,6 +56,7 @@
 ![Microsoft Teams](https://img.shields.io/badge/Microsoft_Teams-6264A7?style=flat-square&logo=microsoftteams&logoColor=white)
 
 ## 📂 Projects
+
 ---
 
 | Project | Period | Description | Role | Tech Stack |
@@ -66,6 +69,7 @@
 | **Real-Time IV Monitoring System** | 2024.03–2024.06 | 수액 무게 측정 데이터를 활용한 실시간 수액 잔량 및 교체 시점 모니터링 시스템 | PM, 요구사항 분석, 센서 및 애플리케이션 연동 | Arduino, HX711, HC-06 Bluetooth, MIT App Inventor, Firebase |
 
 ## 🎓 Education
+
 ---
 
 **Konyang University**
@@ -77,6 +81,7 @@
 AI 및 Java Spring 기반 풀스택 개발 과정 | 2026.06–2026.12 (952시간)
 
 ## 🏆 Awards & Activities
+
 ---
 
 - 2024 건양대학교 공학 프로젝트 성과전시회 우수상
@@ -85,6 +90,7 @@ AI 및 Java Spring 기반 풀스택 개발 과정 | 2026.06–2026.12 (952시간
   - 뇌 CT 영상 기반 뇌졸중 진단 보조 시스템 관련 논문 발표
 
 ## 📫 Contact
+
 ---
 
 - **Email**: lsy6260@gmail.com
