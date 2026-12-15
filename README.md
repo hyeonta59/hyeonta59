@@ -14,6 +14,8 @@
 기술과 데이터를 연결해 안정적으로 동작하는 서비스를 만드는 개발자를 지향합니다.
 
 <br/>
+<img src="https://dummyimage.com/1200x2/111111/111111.png" width="100%" height="2" alt="divider"/>
+<br/>
 
 <h2><strong>Tech Stack</strong></h2>
 
@@ -24,6 +26,8 @@
 <img src="https://img.shields.io/badge/MyBatis-000000?style=flat-square"/>
 
 <br/><br/>
+<img src="https://dummyimage.com/1200x1/E5E7EB/E5E7EB.png" width="100%" height="1" alt="sub-divider"/>
+<br/>
 
 **Frontend**<br/>
 <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
@@ -32,12 +36,16 @@
 <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
 
 <br/><br/>
+<img src="https://dummyimage.com/1200x1/E5E7EB/E5E7EB.png" width="100%" height="1" alt="sub-divider"/>
+<br/>
 
 **Database**<br/>
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
 <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black"/>
 
 <br/><br/>
+<img src="https://dummyimage.com/1200x1/E5E7EB/E5E7EB.png" width="100%" height="1" alt="sub-divider"/>
+<br/>
 
 **AI & Healthcare Software**<br/>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
@@ -47,12 +55,16 @@
 <img src="https://img.shields.io/badge/PyQt5-41CD52?style=flat-square&logo=qt&logoColor=white"/>
 
 <br/><br/>
+<img src="https://dummyimage.com/1200x1/E5E7EB/E5E7EB.png" width="100%" height="1" alt="sub-divider"/>
+<br/>
 
 **Mobile & Device Integration**<br/>
 <img src="https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white"/>
 <img src="https://img.shields.io/badge/App_Inventor-8B5CF6?style=flat-square"/>
 
 <br/><br/>
+<img src="https://dummyimage.com/1200x1/E5E7EB/E5E7EB.png" width="100%" height="1" alt="sub-divider"/>
+<br/>
 
 **Tools**<br/>
 <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
@@ -60,6 +72,8 @@
 <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white"/>
 <img src="https://img.shields.io/badge/MySQL_Workbench-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
 
+<br/>
+<img src="https://dummyimage.com/1200x2/111111/111111.png" width="100%" height="2" alt="divider"/>
 <br/>
 
 <h2><strong>Education</strong></h2>
@@ -75,6 +89,8 @@ AI·자바 스프링 기반 풀스택 개발 과정<br/>
 2026.06 – 2026.12 | 952시간
 
 <br/>
+<img src="https://dummyimage.com/1200x2/111111/111111.png" width="100%" height="2" alt="divider"/>
+<br/>
 
 <h2><strong>Awards & Activities</strong></h2>
 
@@ -83,6 +99,8 @@ AI·자바 스프링 기반 풀스택 개발 과정<br/>
 - **논문 구두 발표** – 한국지식정보기술학회 학술대회 (2026)
   - 뇌 CT 기반 뇌졸중 진단 보조 시스템 및 사용자 인터페이스 설계
 
+<br/>
+<img src="https://dummyimage.com/1200x2/111111/111111.png" width="100%" height="2" alt="divider"/>
 <br/>
 
 <h2><strong>Projects</strong></h2>
@@ -143,6 +161,8 @@ AI·자바 스프링 기반 풀스택 개발 과정<br/>
   </tbody>
 </table>
 
+<br/>
+<img src="https://dummyimage.com/1200x2/111111/111111.png" width="100%" height="2" alt="divider"/>
 <br/>
 
 <h2><strong>Contact</strong></h2>
