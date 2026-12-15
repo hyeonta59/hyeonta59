@@ -60,7 +60,7 @@
 |---|---|---|---|---|
 | **STOCK:ON** | 2026.11–2026.12 | 전자결재 기반 스마트 재고·물류 관리 시스템 | 입고 및 재고 기능 개발 | Java, Spring Boot, Spring Security, JWT, MyBatis, MySQL, React, TypeScript |
 | **MoodON** | 2026.10–2026.11 | 주식 뉴스 감성 분석과 시장 데이터를 활용한 초보 투자자 지원 플랫폼 | 주식 데이터 수집 로직 및 대시보드 연동 | Java, Spring Boot, FastAPI, LangChain, Gemini API, React, MySQL |
-| **V-MAP** | 2026.03–2026.06 | 비조영 MRI를 기반으로 조영 후 뇌종양 MRI 영상 생성 | PM, UI 개발 참여 | Python, PyTorch |
+| **V-MAP** | 2026.03–2026.06 | 비조영 MRI를 기반으로 조영 후 뇌종양 MRI 영상 생성 | PM, MRI 생성 결과 시각화 및 비교 기능 구현, UI 설계·개발 | Python, PyTorch |
 | **Stroke Diagnosis Assistance System** | 2025.03–2025.06 | 뇌 CT 영상 기반 뇌졸중 유형 분류 및 병변 위치 시각화 시스템 | 영상 전처리, U-Net 병변 분할 모델 개발, UI 연동 | Python, PyTorch, U-Net, PyQt5 |
 | **HelpUp** | 2024.08–2024.12 | 사용자 맞춤형 긴급 구조 요청 애플리케이션 | CM, UI 설계 및 화면 구현, 형상 관리 | Git, GitHub, Microsoft Teams, Figma |
 | **Real-Time IV Monitoring System** | 2024.03–2024.06 | 수액 무게 측정 데이터를 활용한 실시간 수액 잔량 및 교체 시점 모니터링 시스템 | PM, 요구사항 분석, 센서 및 애플리케이션 연동 | Arduino, HX711, HC-06 Bluetooth, MIT App Inventor, Firebase |
@@ -73,7 +73,7 @@
 의료IT공학과 | 2023.03–2027.02 (졸업 예정)
 
 **Hankyung.com IT Education Center**  
-AI 및 Java Spring 기반 풀스택 개발 과정 | 2026.06–2026.12 (952시간)
+Java Spring 기반 풀스택 개발 과정 | 2026.06–2026.12 (952시간)
 
 <img src="https://dummyimage.com/1200x1/7A828E/7A828E.png" width="100%" height="1" alt="divider"/>
 
@@ -82,7 +82,7 @@ AI 및 Java Spring 기반 풀스택 개발 과정 | 2026.06–2026.12 (952시간
 - 2024 건양대학교 공학 프로젝트 성과전시회 우수상
 - 2025 건양대학교 공학 프로젝트 성과전시회 우수상
 - 2026 한국지식정보기술학회 학술대회 구두 발표
-  - 뇌 CT 영상 기반 뇌졸중 진단 보조 시스템 관련 논문 발표
+  - 뇌 CT 기반 뇌졸중 진단 보조 시스템 관련 논문 발표
 
 <img src="https://dummyimage.com/1200x1/7A828E/7A828E.png" width="100%" height="1" alt="divider"/>
 
