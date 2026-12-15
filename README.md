@@ -1,13 +1,13 @@
 <div align="left">
 
 <img
-  src="https://capsule-render.vercel.app/api?type=rect&color=6A78A9&height=180&section=header&text=SI%20HYEON%20LEE&fontSize=42&fontColor=FFFFFF&fontAlignY=40&desc=Software%20Developer%20%7C%20Medical%20IT%20%26%20AI&descSize=16&descAlignY=65"
+  src="https://capsule-render.vercel.app/api?type=rect&color=6A78A9&height=180&section=header&text=SI%20HYEON%20LEE&fontSize=42&fontColor=FFFFFF&fontAlignY=40&desc=Software%20Developer%20%7C%20Medical%20IT%20and%20AI&descSize=16&descAlignY=65"
   width="100%"
 />
 
 <hr/>
 
-<h3><strong>About Me</strong></h3>
+<h2><strong>About Me</strong></h2>
 
 <p>
   의료IT공학을 전공하며 웹 서비스 개발과 AI 기반 응용 프로그램 개발을 경험했습니다.<br/>
@@ -17,10 +17,9 @@
 
 <hr/>
 
-<h3><strong>Tech Stack</strong></h3>
+<h2><strong>Tech Stack</strong></h2>
 
-**Backend**
-
+**Backend**  
 <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
 <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
 <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white"/>
@@ -28,8 +27,7 @@
 
 <hr/>
 
-**Frontend**
-
+**Frontend**  
 <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
@@ -37,15 +35,13 @@
 
 <hr/>
 
-**Database**
-
+**Database**  
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
 <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black"/>
 
 <hr/>
 
-**AI & Healthcare Software**
-
+**AI & Healthcare Software**  
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
 <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
 <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
@@ -54,15 +50,13 @@
 
 <hr/>
 
-**Mobile & Device Integration**
-
+**Mobile & Device Integration**  
 <img src="https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white"/>
 <img src="https://img.shields.io/badge/App_Inventor-8B5CF6?style=flat-square"/>
 
 <hr/>
 
-**Tools**
-
+**Tools**  
 <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
 <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
 <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white"/>
@@ -70,23 +64,21 @@
 
 <hr/>
 
-<h3><strong>Education</strong></h3>
+<h2><strong>Education</strong></h2>
 
-**건양대학교**
-
+**건양대학교**  
 의료IT공학과  
 2023.03 – 2027.02 (졸업 예정)
 
 <br/>
 
-**한경닷컴 IT교육센터**
-
+**한경닷컴 IT교육센터**  
 AI·자바 스프링 기반 풀스택 개발 과정  
 2026.06 – 2026.12 | 952시간
 
 <hr/>
 
-<h3><strong>Awards & Activities</strong></h3>
+<h2><strong>Awards & Activities</strong></h2>
 
 - **우수상** – 건양대학교 공학 프로젝트 성과발표회 (2024)
 - **우수상** – 건양대학교 공학 프로젝트 성과발표회 (2025)
@@ -95,7 +87,7 @@ AI·자바 스프링 기반 풀스택 개발 과정
 
 <hr/>
 
-<h3><strong>Projects</strong></h3>
+<h2><strong>Projects</strong></h2>
 
 <table>
   <thead>
@@ -155,7 +147,7 @@ AI·자바 스프링 기반 풀스택 개발 과정
 
 <hr/>
 
-<h3><strong>Contact</strong></h3>
+<h2><strong>Contact</strong></h2>
 
 <a href="mailto:lsy6260@gmail.com">
   <img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white"/>
