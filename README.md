@@ -1,12 +1,12 @@
-<img src="https://capsule-render.vercel.app/api?type=rect&color=6A78A9&height=175&section=header&text=SI%20HYEON%20LEE&fontSize=40&fontColor=FFFFFF&fontAlignY=42&desc=Software%20Developer%20%7C%20Medical%20IT%20and%20AI&descSize=16&descAlignY=68" width="100%" alt="Header"/>
+ <img src="https://capsule-render.vercel.app/api?type=rect&color=6A78A9&height=175&section=header&text=SI%20HYEON%20LEE&fontSize=40&fontColor=FFFFFF&fontAlignY=42&desc=Software%20Developer%20%7C%20Medical%20IT%20and%20AI&descSize=16&descAlignY=68" width="100%" alt="Header"/>
 
 <img src="https://dummyimage.com/1200x1/7A828E/7A828E.png" width="100%" height="1" alt="divider"/>
 
 ## 👋 About Me
 
-의료IT공학을 전공하며 웹 애플리케이션, AI 기반 분석 시스템 및 디바이스 연동 소프트웨어를 개발했습니다.<br/>
-프로젝트에서 데이터 수집과 기능 구현뿐 아니라 UI 설계 및 화면 구현에도 꾸준히 참여했습니다.<br/>
-서비스의 전체 흐름을 이해하고 요구사항에 맞는 기능을 안정적으로 구현하는 개발자를 지향합니다.
+의료IT공학을 전공하며 웹 애플리케이션, AI 기반 분석 시스템 및 디바이스 연동 소프트웨어를 개발했습니다.  
+프로젝트를 통해 데이터 처리와 기능 구현부터 UI 설계 및 화면 구현까지 소프트웨어 개발 전반을 경험했습니다.  
+서비스의 전체 흐름을 이해하고 요구사항에 맞는 기능을 안정적으로 구현하는 백엔드 개발자를 지향합니다.
 
 <img src="https://dummyimage.com/1200x1/7A828E/7A828E.png" width="100%" height="1" alt="divider"/>
 
@@ -54,7 +54,6 @@
 
 <img src="https://dummyimage.com/1200x1/7A828E/7A828E.png" width="100%" height="1" alt="divider"/>
 
-
 | Project | Period | Description | Role | Tech Stack |
 |---|---|---|---|---|
 | **스마트 재고·물류 관리 시스템 (STOCK-ON)** | 2026.11–2026.12 | 전자결재 기반 스마트 재고·물류 관리 시스템 | 입고 및 재고 기능 개발 | Java, Spring Boot, Spring Security, JWT, MyBatis, MySQL, React, TypeScript |
@@ -72,7 +71,7 @@
 의료IT공학과 | 2023.03–2027.02 (졸업 예정)
 
 **Hankyung.com IT Education Center**  
-Java Spring 기반 풀스택 개발 과정 | 2026.06–2026.12 (952시간)
+Java Spring 기반 풀스택 개발 과정 | 2026.06–2026.12 (952시간, 수료 예정)
 
 <img src="https://dummyimage.com/1200x1/7A828E/7A828E.png" width="100%" height="1" alt="divider"/>
 
